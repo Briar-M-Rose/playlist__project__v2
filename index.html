@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playlists Project</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- This page will be used to structure our project. -->
+    <main class="league-spartan-regular main-section">
+      <!-- Header Text -->
+      <header>
+        <h1 class="header-bubble">Playlist Generator</h1>
+      </header>
+      <!-- Main Interactive Section. -->
+      <section class="main-items">
+        <section class="main-interactive">
+          <!-- Playlist Description -->
+          <section class="playlist-description">
+            <!-- We may add modals for these that will tell a user more information. -->
+            <h2 id="playlist-name" class="playlist-header descriptor">Playlist</h2>
+            <h3 id="created-in" class="playlist-subheader descriptor">Created In</h3>
+            <h4 id="vibe" class="playlist-subheader descriptor">Vibes</h4>
+            <!-- Inquiry Button -->
+            <section class="inquiry">
+              <nav class="navigation">
+                <ul class="list">
+                  <li class="list-item">BOOs</li>
+                  <li class="list-item">NOOs</li>
+                  <li class="list-item">THROOs</li>
+                  <li class="list-item">ZOOs</li>
+                  <li class="list-item">QOOs</li>
+                  <li class="list-item">All</li>
+                </ul>
+              </nav>
+              <button id="inquiryButton" class="inquiry-button" onclick="resetWebsite()">?</button>
+            </section>
+          </section>
+                    <!-- Navbar -->
+          <!-- Interactive Buttons. These should have modals that confirm the action, as well tell you more about the action. -->
+          <section class="button-section">
+            <!-- Section for shuffle button -->
+            <section>
+              <!-- 'Discard Button Below' -->
+              <button onclick="displayPlaylist()" class="large-button white">
+                SHUFFLE
+              </button>
+            </section>
+            <!-- Section for go to button -->
+            <section class="description-button-section">
+              <!-- 'Description' Button Below -->
+            </section>
+          </section>
+        </section>
+      </section>
+      <!-- Inquiry Modal -->
+      <section id="generalModal" class="modal" onclick="closeGeneralModal()">
+        <!-- Modal Content -->
+        <section id="generalModalContent" class="modal-content">
+          <span onclick="closeGeneralModal()" id="generalCloseButton" class="close">&times;</span>
+          <h2 class="modal-title">Welcome to my Playlist Project!</h2>
+          <p class="modal-text">
+            This website was made using basic HTML, CSS, and JavaScript! The
+            'Shuffle' button will generate a playlist from 29 of my playlist
+            titled 'Boos', or you can use the filter button for other playlist groups.
+            The 'Learn' will tell you some about that playlist.
+          </p>
+        </section>
+      </section>
+      <section id="playlistModal" class="modal" onclick="closePlaylistModal()">
+        <!-- Modal Content -->
+        <section id="playlistModalContent" class="modal-content">
+          <span id="playlistCloseButton" class="close" onclick="closePlaylistModal()">&times;</span>
+          <h2 class="modal-title" id="playlist-title">
+            <!-- This is where the title of our playlists' modals will go. -->
+          </h2>
+          <p class="modal-text" id="playlist-description">
+            <!-- This is where our playlist description will land. -->
+          </p>
+        </section>
+      </section>
+    </main>
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
